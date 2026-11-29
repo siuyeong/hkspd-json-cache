@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-11-28T23:31:00Z",
+    "latitude": "22.3113449288158",
+    "longitude": "114.257938464783",
+    "tuned_address": "將軍澳尚德邨尚仁樓",
+    "tuned_profile": "61歲蔡姓男子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202611290731",
+    "gender": "男",
+    "age": "61",
+    "method_1": "燒炭",
+    "method_2": "出血",
+    "reason_1": "不詳",
+    "districts": "西貢區",
+    "month": "11",
+    "age_group": "60 – 64",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-11-28T21:02:00Z",
     "latitude": "22.4474689897888",
     "longitude": "114.169113757892",
