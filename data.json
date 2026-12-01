@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-01T05:08:00Z",
+    "latitude": "22.3767213603349",
+    "longitude": "114.006758213694",
+    "tuned_address": "屯門掃管笏村一汽車",
+    "tuned_profile": "一名男子",
+    "tuned_state": "企圖自殺",
+    "source": "https://siuyeo.ng/hkspd202612011308",
+    "gender": "男",
+    "method_1": "燒炭",
+    "reason_1": "不詳",
+    "districts": "屯門區",
+    "month": "12",
+    "age_group": "不詳",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-01T01:00:00Z",
     "latitude": "22.4497192505579",
     "longitude": "114.161452561676",
