@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-05T02:16:00Z",
+    "latitude": "22.3589795017481",
+    "longitude": "114.128375710789",
+    "tuned_address": "新界葵芳邨葵歡樓",
+    "tuned_profile": "一名男子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612051016",
+    "gender": "男",
+    "method_1": "燒炭",
+    "reason_1": "不詳",
+    "districts": "葵青區",
+    "month": "12",
+    "age_group": "不詳",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-04T05:22:00Z",
     "latitude": "22.3197147484869",
     "longitude": "114.162589754185",
