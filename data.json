@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-07T05:03:00Z",
+    "latitude": "22.3067599280995",
+    "longitude": "114.190649462053",
+    "tuned_address": "紅磡戴亞街附近排水渠",
+    "tuned_profile": "一名男子",
+    "tuned_state": "企圖自殺",
+    "source": "https://siuyeo.ng/hkspd202612071303",
+    "gender": "男",
+    "method_1": "淹溺",
+    "reason_1": "不詳",
+    "districts": "九龍城區",
+    "month": "12",
+    "age_group": "不詳",
+    "area": "九龍",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-06T22:38:00Z",
     "latitude": "22.2906310946177",
     "longitude": "114.145952228818",
