@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-11T12:58:00Z",
+    "latitude": "22.5244308459133",
+    "longitude": "114.208649547940",
+    "tuned_address": "船灣鹿頸路一汽車",
+    "tuned_profile": "45歲男子",
+    "tuned_state": "企圖自殺",
+    "source": "https://siuyeo.ng/hkspd202612112058",
+    "gender": "男",
+    "age": "45",
+    "method_1": "燒炭",
+    "reason_1": "不詳",
+    "districts": "北區",
+    "month": "12",
+    "age_group": "45 – 49",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-11T10:56:00Z",
     "latitude": "22.3288740163872",
     "longitude": "114.203709635544",
