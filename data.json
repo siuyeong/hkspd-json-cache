@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-12T07:25:00Z",
+    "latitude": "22.3250820404740",
+    "longitude": "114.169803613708",
+    "tuned_address": "太子花園街217號",
+    "tuned_profile": "23歲高姓青年",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612121525",
+    "gender": "男",
+    "age": "23",
+    "method_1": "自縊",
+    "reason_1": "工作",
+    "districts": "油尖旺區",
+    "month": "12",
+    "age_group": "20 – 24",
+    "area": "九龍",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-12T04:06:00Z",
     "latitude": "22.3710238429803",
     "longitude": "114.139229409281",
