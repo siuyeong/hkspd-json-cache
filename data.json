@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-13T02:22:00Z",
+    "latitude": "22.2871120802864",
+    "longitude": "114.148698379915",
+    "tuned_address": "上環文咸西街僑港大廈",
+    "tuned_profile": "34歲女子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612131022",
+    "gender": "女",
+    "age": "34",
+    "method_1": "燒炭",
+    "reason_1": "工作",
+    "districts": "中西區",
+    "month": "12",
+    "age_group": "30 – 34",
+    "area": "港島",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-12T19:57:00Z",
     "latitude": "22.3233468128059",
     "longitude": "114.247596649706",
