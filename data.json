@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-18T10:17:00Z",
+    "latitude": "22.3105384845946",
+    "longitude": "114.261672950050",
+    "tuned_address": "將軍澳富康花園一單位",
+    "tuned_profile": "27歲男子",
+    "tuned_state": "企圖自殺",
+    "source": "https://siuyeo.ng/hkspd202612181817",
+    "gender": "男",
+    "age": "27",
+    "method_1": "出血",
+    "reason_1": "財政",
+    "districts": "西貢區",
+    "month": "12",
+    "age_group": "25 – 29",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-18T05:32:00Z",
     "latitude": "22.4596850506911",
     "longitude": "114.170122544332",
