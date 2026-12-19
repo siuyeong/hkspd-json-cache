@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-19T06:08:00Z",
+    "latitude": "22.3037095149446",
+    "longitude": "114.193099542595",
+    "tuned_address": "紅磡環海街11號對開海面",
+    "tuned_profile": "一名男子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612191408",
+    "gender": "男",
+    "method_1": "淹溺",
+    "reason_1": "不詳",
+    "districts": "九龍城區",
+    "month": "12",
+    "age_group": "不詳",
+    "area": "九龍",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-18T10:17:00Z",
     "latitude": "22.3105384845946",
     "longitude": "114.261672950050",
