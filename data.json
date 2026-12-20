@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-20T00:08:00Z",
+    "latitude": "22.3672323627761",
+    "longitude": "114.125596244304",
+    "tuned_address": "葵涌大窩口邨富貴樓",
+    "tuned_profile": "一名女子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612200808",
+    "gender": "女",
+    "method_1": "自縊",
+    "reason_1": "不詳",
+    "districts": "葵青區",
+    "month": "12",
+    "age_group": "不詳",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-19T06:08:00Z",
     "latitude": "22.3037095149446",
     "longitude": "114.193099542595",
