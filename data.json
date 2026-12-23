@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-23T00:45:00Z",
+    "latitude": "22.3139836616635",
+    "longitude": "114.266203745664",
+    "tuned_address": "坑口新寶城一大廈高處",
+    "tuned_profile": "70歲李姓老翁",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612230845",
+    "gender": "男",
+    "age": "70",
+    "method_1": "跳落",
+    "reason_1": "家庭",
+    "reason_2": "財政",
+    "districts": "西貢區",
+    "month": "12",
+    "age_group": "70 – 74",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-23T00:26:00Z",
     "latitude": "22.4935771348712",
     "longitude": "114.140348112474",
