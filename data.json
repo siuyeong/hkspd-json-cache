@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-24T04:00:00Z",
+    "latitude": "22.3378175672452",
+    "longitude": "114.199014692235",
+    "tuned_address": "新蒲崗利運工廠大廈一單位",
+    "tuned_profile": "17歲少女",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612241200",
+    "gender": "女",
+    "age": "17",
+    "method_1": "藥品",
+    "reason_1": "健康",
+    "districts": "黃大仙區",
+    "month": "12",
+    "age_group": "15 – 19",
+    "area": "九龍",
+    "mental_illness": "沒有",
+    "emotional_illness": "有"
+  },
+  {
     "date": "2026-12-24T02:35:00Z",
     "latitude": "22.3353393066355",
     "longitude": "114.167473990016",
