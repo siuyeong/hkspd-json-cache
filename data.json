@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-26T00:28:00Z",
+    "latitude": "22.3071271340322",
+    "longitude": "114.250428500685",
+    "tuned_address": "照鏡環健明邨明域樓",
+    "tuned_profile": "一名男子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612260828",
+    "gender": "男",
+    "method_1": "跳落",
+    "reason_1": "不詳",
+    "districts": "西貢區",
+    "month": "12",
+    "age_group": "不詳",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-25T14:00:00Z",
     "latitude": "22.3297343207728",
     "longitude": "114.202977027574",
