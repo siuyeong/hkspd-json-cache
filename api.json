@@ -1,6 +1,6 @@
 [
   {
-    "caseID": "2026122602",
+    "caseID": "2026122603",
     "newsDate": "2026-12-26",
     "newsTime": "20:00",
     "newsHelp": "有",
@@ -25,6 +25,34 @@
     "missingRecord": "沒有",
     "reason1": "不詳",
     "type1": "跳落"
+  },
+  {
+    "caseID": "2026122602",
+    "newsDate": "2026-12-26",
+    "newsTime": "21:12",
+    "newsHelp": "有",
+    "newsURL": "https://siuyeo.ng/hkspd202612261844",
+    "caseDate": "2026-12-26",
+    "caseTime": "18:44",
+    "Area": "新界",
+    "District": "西貢區",
+    "subDistrict": "將軍澳",
+    "Unit": "富康花園",
+    "subUnit": "一單位",
+    "Latitude": "22.3105384845946",
+    "Longitude": "114.261672950050",
+    "House": "居屋",
+    "firstName": "不詳",
+    "Gender": "男",
+    "Age": "36",
+    "Hospitalized": "沒有",
+    "State": "身亡",
+    "suicideNote": "有",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有",
+    "missingRecord": "沒有",
+    "reason1": "財政",
+    "type1": "燒炭"
   },
   {
     "caseID": "2026122601",
