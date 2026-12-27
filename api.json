@@ -1,6 +1,6 @@
 [
   {
-    "caseID": "2026122603",
+    "caseID": "2026122604",
     "newsDate": "2026-12-26",
     "newsTime": "20:00",
     "newsHelp": "有",
@@ -28,7 +28,7 @@
     "type1": "跳落"
   },
   {
-    "caseID": "2026122602",
+    "caseID": "2026122603",
     "newsDate": "2026-12-26",
     "newsTime": "21:12",
     "newsHelp": "有",
@@ -54,6 +54,33 @@
     "missingRecord": "沒有",
     "reason1": "財政",
     "type1": "燒炭"
+  },
+  {
+    "caseID": "2026122602",
+    "newsDate": "2026-12-26",
+    "newsTime": "14:34",
+    "newsHelp": "有",
+    "newsURL": "https://siuyeo.ng/hkspd202612271334",
+    "caseDate": "2026-12-26",
+    "caseTime": "13:34",
+    "Area": "九龍",
+    "District": "油尖旺區",
+    "subDistrict": "尖沙咀",
+    "Unit": "海港城",
+    "subUnit": "對開海面",
+    "Latitude": "22.2988778223543",
+    "Longitude": "114.166930746704",
+    "House": "非住宅",
+    "firstName": "不詳",
+    "Gender": "男",
+    "Hospitalized": "有",
+    "State": "清醒",
+    "suicideNote": "沒有",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有",
+    "missingRecord": "沒有",
+    "reason1": "不詳",
+    "type1": "淹溺"
   },
   {
     "caseID": "2026122601",
@@ -193120,8 +193147,8 @@
     "subDistrict": "尖沙咀",
     "Unit": "海港城",
     "subUnit": "對開海面",
-    "Latitude": "22.2956030000000",
-    "Longitude": "114.165950000000",
+    "Latitude": "22.2960875449914",
+    "Longitude": "114.167532114177",
     "House": "非住宅",
     "firstName": "熊",
     "Gender": "女",
