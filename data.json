@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-27T05:34:00Z",
+    "latitude": "22.2988778223543",
+    "longitude": "114.166930746704",
+    "tuned_address": "尖沙咀海港城對開海面",
+    "tuned_profile": "一名男子",
+    "tuned_state": "企圖自殺",
+    "source": "https://siuyeo.ng/hkspd202612271334",
+    "gender": "男",
+    "method_1": "淹溺",
+    "reason_1": "不詳",
+    "districts": "油尖旺區",
+    "month": "12",
+    "age_group": "不詳",
+    "area": "九龍",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-26T11:03:00Z",
     "latitude": "22.2935811238376",
     "longitude": "114.174042836407",
@@ -131099,8 +131117,8 @@
   },
   {
     "date": "2020-06-23T12:00:00Z",
-    "latitude": "22.2956030000000",
-    "longitude": "114.165950000000",
+    "latitude": "22.2960875449914",
+    "longitude": "114.167532114177",
     "tuned_address": "尖沙咀海港城對開海面",
     "tuned_profile": "19歲熊姓女青年",
     "tuned_state": "企圖自殺",
