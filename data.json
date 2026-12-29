@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-29T07:16:00Z",
+    "latitude": "22.2749424046307",
+    "longitude": "114.294285520161",
+    "tuned_address": "葵涌海峰花園一單位",
+    "tuned_profile": "17歲少年",
+    "tuned_state": "企圖自殺",
+    "source": "https://siuyeo.ng/hkspd202612291516",
+    "gender": "男",
+    "age": "17",
+    "method_1": "藥品",
+    "reason_1": "不詳",
+    "districts": "葵青區",
+    "month": "12",
+    "age_group": "15 – 19",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-28T03:00:00Z",
     "latitude": "22.2749424046307",
     "longitude": "114.294285520161",
