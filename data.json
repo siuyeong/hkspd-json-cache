@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-29T09:27:00Z",
+    "latitude": "22.3433774395775",
+    "longitude": "114.200031591304",
+    "tuned_address": "鑽石山鳳德邨斑鳳樓",
+    "tuned_profile": "40歲蔡姓男子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612291727",
+    "gender": "男",
+    "age": "40",
+    "method_1": "燒炭",
+    "reason_1": "不詳",
+    "districts": "黃大仙區",
+    "month": "12",
+    "age_group": "40 – 44",
+    "area": "九龍",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-29T07:16:00Z",
     "latitude": "22.2749424046307",
     "longitude": "114.294285520161",
