@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-28T03:00:00Z",
+    "latitude": "22.2749424046307",
+    "longitude": "114.294285520161",
+    "tuned_address": "清水灣布袋澳一帶",
+    "tuned_profile": "51歲黃姓男子",
+    "tuned_state": "企圖自殺",
+    "source": "https://siuyeo.ng/hkspd202612281100",
+    "gender": "男",
+    "age": "51",
+    "method_1": "淹溺",
+    "reason_1": "健康",
+    "districts": "西貢區",
+    "month": "12",
+    "age_group": "50 – 54",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "沒有"
+  },
+  {
     "date": "2026-12-27T05:34:00Z",
     "latitude": "22.2988778223543",
     "longitude": "114.166930746704",
