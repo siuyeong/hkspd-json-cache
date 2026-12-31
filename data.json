@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-31T11:22:00Z",
+    "latitude": "22.3625759162176",
+    "longitude": "114.123597450192",
+    "tuned_address": "葵涌葵盛西邨3座",
+    "tuned_profile": "67歲曾姓男子",
+    "tuned_state": "自殺身亡",
+    "source": "https://siuyeo.ng/hkspd202612311922",
+    "gender": "男",
+    "age": "67",
+    "method_1": "自縊",
+    "reason_1": "健康",
+    "districts": "葵青區",
+    "month": "12",
+    "age_group": "65 – 69",
+    "area": "新界",
+    "mental_illness": "沒有",
+    "emotional_illness": "有"
+  },
+  {
     "date": "2026-12-31T08:32:00Z",
     "latitude": "22.2771069359662",
     "longitude": "114.191309057665",
