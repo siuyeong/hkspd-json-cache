@@ -45,6 +45,17 @@ jobs:
           # 使用 --allow-empty 参数来允许空提交
           git commit -m "Update risk_overall.json" --allow-empty || echo "No changes to commit"
           
-          # 确保推送之前拉取最新的更改
-          git pull --rebase || echo "No changes to pull"
-          git push
+          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
+          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main || git rebase --abort
+            if git push origin main; then
+              echo "Pushed on attempt $attempt"
+              break
+            fi
+            if [ "$attempt" = "5" ]; then
+              echo "Push failed after 5 attempts"
+              exit 1
+            fi
+            sleep $((RANDOM % 10 + 5))
+          done
