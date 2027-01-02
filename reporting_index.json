@@ -1,0 +1,123 @@
+{
+  "index_percent": 34.8,
+  "compliant": 23,
+  "applicable": 66,
+  "n_articles": 6,
+  "by_item": [
+    {
+      "item_no": 1,
+      "item": "1_提供求助資訊",
+      "compliant": 6,
+      "applicable": 6,
+      "rate_percent": 100.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 2,
+      "item": "2_公眾教育",
+      "compliant": 0,
+      "applicable": 6,
+      "rate_percent": 0.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 3,
+      "item": "3_應對／求助故事",
+      "compliant": 0,
+      "applicable": 6,
+      "rate_percent": 0.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 4,
+      "item": "4_名人個案謹慎",
+      "compliant": 0,
+      "applicable": 0,
+      "rate_percent": null,
+      "na_count": 6
+    },
+    {
+      "item_no": 5,
+      "item": "5_喪親／親歷者訪談謹慎",
+      "compliant": 0,
+      "applicable": 0,
+      "rate_percent": null,
+      "na_count": 6
+    },
+    {
+      "item_no": 6,
+      "item": "6_記者自身受影響意識",
+      "compliant": 0,
+      "applicable": 0,
+      "rate_percent": null,
+      "na_count": 6
+    },
+    {
+      "item_no": 7,
+      "item": "7_唔顯眼／唔重複報道",
+      "compliant": 0,
+      "applicable": 6,
+      "rate_percent": 0.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 8,
+      "item": "8_唔描述方法",
+      "compliant": 0,
+      "applicable": 6,
+      "rate_percent": 0.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 9,
+      "item": "9_唔提供地點細節",
+      "compliant": 0,
+      "applicable": 6,
+      "rate_percent": 0.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 10,
+      "item": "10_唔煽情／浪漫化語言",
+      "compliant": 5,
+      "applicable": 6,
+      "rate_percent": 83.3,
+      "na_count": 0
+    },
+    {
+      "item_no": 11,
+      "item": "11_唔煽情標題",
+      "compliant": 0,
+      "applicable": 6,
+      "rate_percent": 0.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 12,
+      "item": "12_唔用現場影像／連結",
+      "compliant": 2,
+      "applicable": 6,
+      "rate_percent": 33.3,
+      "na_count": 0
+    },
+    {
+      "item_no": 13,
+      "item": "13_唔公開遺書內容",
+      "compliant": 6,
+      "applicable": 6,
+      "rate_percent": 100.0,
+      "na_count": 0
+    },
+    {
+      "item_no": 14,
+      "item": "14_唔簡化單一原因",
+      "compliant": 4,
+      "applicable": 6,
+      "rate_percent": 66.7,
+      "na_count": 0
+    }
+  ],
+  "method": "按 WHO 2023 十四項建議評分，操作準則由 HKSPD 訂定",
+  "manual_version": "v0.2",
+  "updated_at": "2027-01-02T12:17:22.988738+08:00"
+}
