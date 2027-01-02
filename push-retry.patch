@@ -1,0 +1,374 @@
+diff --git a/.github/workflows/api.yml b/.github/workflows/api.yml
+index 131c28c..6d8dc22 100644
+--- a/.github/workflows/api.yml
++++ b/.github/workflows/api.yml
+@@ -50,6 +50,17 @@ jobs:
+           # 使用 --allow-empty 參數來允許空提交
+           git commit -m "Update api.json" --allow-empty || echo "No changes to commit"
+           
+-          # 確保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/cc_data.yml b/.github/workflows/cc_data.yml
+index f6b33b7..61b0e1c 100644
+--- a/.github/workflows/cc_data.yml
++++ b/.github/workflows/cc_data.yml
+@@ -43,6 +43,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update cc_data.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/e_suicide_death.yml b/.github/workflows/e_suicide_death.yml
+index 956ed44..1c37672 100644
+--- a/.github/workflows/e_suicide_death.yml
++++ b/.github/workflows/e_suicide_death.yml
+@@ -43,6 +43,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update e_suicide_death.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/main.yml b/.github/workflows/main.yml
+index 9d95b74..d604832 100644
+--- a/.github/workflows/main.yml
++++ b/.github/workflows/main.yml
+@@ -50,6 +50,17 @@ jobs:
+           # 使用 --allow-empty 參數來允許空提交
+           git commit -m "Update data.json" --allow-empty || echo "No changes to commit"
+           
+-          # 確保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/news_wordcloud.yml b/.github/workflows/news_wordcloud.yml
+index cda2b09..5e32a72 100644
+--- a/.github/workflows/news_wordcloud.yml
++++ b/.github/workflows/news_wordcloud.yml
+@@ -45,6 +45,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update news_wordcloud.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/reporting_index.yml b/.github/workflows/reporting_index.yml
+index b90e208..16db49a 100644
+--- a/.github/workflows/reporting_index.yml
++++ b/.github/workflows/reporting_index.yml
+@@ -43,5 +43,17 @@ jobs:
+           git config --local user.email "actions@github.com"
+           git add reporting_index.json
+           git commit -m "Update reporting_index.json" --allow-empty || echo "No changes to commit"
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/risk_age_group.yml b/.github/workflows/risk_age_group.yml
+index 973be62..57a13eb 100644
+--- a/.github/workflows/risk_age_group.yml
++++ b/.github/workflows/risk_age_group.yml
+@@ -45,6 +45,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update risk_age_group.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/risk_area.yml b/.github/workflows/risk_area.yml
+index f3b87f0..bd33b27 100644
+--- a/.github/workflows/risk_area.yml
++++ b/.github/workflows/risk_area.yml
+@@ -45,6 +45,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update risk_area.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/risk_index.yml b/.github/workflows/risk_index.yml
+index 25b8f8b..6b4a3c8 100644
+--- a/.github/workflows/risk_index.yml
++++ b/.github/workflows/risk_index.yml
+@@ -45,6 +45,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update risk_index.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/risk_overall.yml b/.github/workflows/risk_overall.yml
+index f565d07..9523e6a 100644
+--- a/.github/workflows/risk_overall.yml
++++ b/.github/workflows/risk_overall.yml
+@@ -45,6 +45,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update risk_overall.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/risk_overall_index.yml b/.github/workflows/risk_overall_index.yml
+index b7bfe1e..072cb31 100644
+--- a/.github/workflows/risk_overall_index.yml
++++ b/.github/workflows/risk_overall_index.yml
+@@ -43,6 +43,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update risk_overall_index.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/risk_reason.yml b/.github/workflows/risk_reason.yml
+index 891af1e..f609752 100644
+--- a/.github/workflows/risk_reason.yml
++++ b/.github/workflows/risk_reason.yml
+@@ -45,6 +45,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update risk_reason.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/suicide_rate.yml b/.github/workflows/suicide_rate.yml
+index 4e554e2..4cbc3c7 100644
+--- a/.github/workflows/suicide_rate.yml
++++ b/.github/workflows/suicide_rate.yml
+@@ -45,6 +45,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update suicide_rate.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/yyyy_all.yml b/.github/workflows/yyyy_all.yml
+index 9487cb8..fe85e04 100644
+--- a/.github/workflows/yyyy_all.yml
++++ b/.github/workflows/yyyy_all.yml
+@@ -43,6 +43,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update yyyy_all.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
+diff --git a/.github/workflows/yyyy_death.yml b/.github/workflows/yyyy_death.yml
+index 1f77427..9e1934e 100644
+--- a/.github/workflows/yyyy_death.yml
++++ b/.github/workflows/yyyy_death.yml
+@@ -43,6 +43,17 @@ jobs:
+           # 使用 --allow-empty 参数来允许空提交
+           git commit -m "Update yyyy_death.json" --allow-empty || echo "No changes to commit"
+           
+-          # 确保推送之前拉取最新的更改
+-          git pull --rebase || echo "No changes to pull"
+-          git push
++          # 多個 workflow 同時 push main 會撞車：pull --rebase 後 push，
++          # 被 rejected 就等一陣再試，最多 5 次（各自改唔同 JSON，rebase 唔會衝突）
++          for attempt in 1 2 3 4 5; do
++            git pull --rebase origin main || git rebase --abort
++            if git push origin main; then
++              echo "Pushed on attempt $attempt"
++              break
++            fi
++            if [ "$attempt" = "5" ]; then
++              echo "Push failed after 5 attempts"
++              exit 1
++            fi
++            sleep $((RANDOM % 10 + 5))
++          done
