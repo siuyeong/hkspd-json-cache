@@ -1,0 +1,47 @@
+name: reporting_index.json - Fetch Google Spreadsheet Data
+
+on:
+  schedule:
+    - cron: '5 * * * *'
+  workflow_dispatch:
+
+jobs:
+  fetch-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v2
+      - name: Fetch CSV and convert to JSON
+        run: |
+          curl -L -o data.csv "https://docs.google.com/spreadsheets/d/1oclU2cZkK1WKMQAezo4yPU1uG149N5OoZ3RtEVIhEdo/gviz/tq?tqx=out:csv&sheet=aggregate&range=A1:F23"
+          python3 - <<'PY'
+          import csv, json, datetime
+          # gviz CSV drops column-A metric labels, so read values by row position:
+          # row2 n_articles, row3 compliant, row4 applicable, row5 index_percent,
+          # row6 method, row7 manual_version (values in column B, index 1).
+          # Items occupy rows 9-22 (14 items), columns A-F.
+          rows=list(csv.reader(open('data.csv',encoding='utf-8')))
+          def val(row_no):  # 1-based row number, column B
+              r=rows[row_no-1]
+              return r[1].strip() if len(r)>=2 else ''
+          n_articles=val(2)
+          if not n_articles or n_articles.startswith('#'):
+              raise SystemExit('aggregate sheet not ready (IMPORTRANGE authorization pending?)')
+          items=[]
+          for r in rows[8:22]:
+              if not r or not r[0].strip().isdigit(): continue
+              rate=r[4].strip().strip('%') if len(r)>4 and r[4].strip() else None
+              items.append({"item_no":int(r[0]),"item":r[1],"compliant":int(r[2]),"applicable":int(r[3]),"rate_percent":float(rate) if rate else None,"na_count":int(r[5])})
+          if len(items)!=14:
+              raise SystemExit(f'expected 14 items, got {len(items)}')
+          out={"index_percent":float(val(5)),"compliant":int(val(3)),"applicable":int(val(4)),"n_articles":int(n_articles),"by_item":items,"method":val(6),"manual_version":val(7),"updated_at":datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat()}
+          json.dump(out,open('reporting_index.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          PY
+      - name: Commit and push changes
+        run: |
+          git config --local user.name "github-actions"
+          git config --local user.email "actions@github.com"
+          git add reporting_index.json
+          git commit -m "Update reporting_index.json" --allow-empty || echo "No changes to commit"
+          git pull --rebase || echo "No changes to pull"
+          git push
